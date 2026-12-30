@@ -4,9 +4,9 @@ export function PageSkeleton() {
       <header className="bg-white/80 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full bg-slate-200 animate-pulse" />
-              <div className="h-6 w-36 bg-slate-200 rounded animate-pulse" />
+            <div className="flex items-center gap-3">
+              <div className="h-9 w-9 rounded-lg bg-slate-200 animate-pulse" />
+              <div className="h-5 w-32 bg-slate-200 rounded animate-pulse" />
             </div>
             <div className="flex items-center gap-3">
               <div className="h-8 w-24 bg-slate-200 rounded-md animate-pulse" />

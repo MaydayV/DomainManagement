@@ -17,9 +17,11 @@ export function Header({ onLogout }: HeaderProps) {
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <div className="flex items-center gap-2 group">
-            <Globe className="w-8 h-8 text-primary-600 transition-transform group-hover:rotate-12" />
-            <h1 className="text-2xl font-bold bg-gradient-to-r from-primary-600 to-purple-600 bg-clip-text text-transparent">
+          <div className="flex items-center gap-3">
+            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 text-white">
+              <Globe className="h-5 w-5" />
+            </div>
+            <h1 className="text-lg font-semibold tracking-tight text-slate-900">
               {t('common.appName')}
             </h1>
           </div>
