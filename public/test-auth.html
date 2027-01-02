@@ -57,7 +57,7 @@
             }
             
             try {
-                const decoded = JSON.parse(atob(token));
+                const decoded = JSON.parse(atob(token.split('.')[0]));
                 const expiresAt = new Date(decoded.expiresAt);
                 const now = new Date();
                 const isExpired = expiresAt < now;
